@@ -1,0 +1,101 @@
+
+:root {
+  --blanco: #ffffff;
+  --dorado: #d4af37;
+  --azul: #002147;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-color: var(--blanco);
+  color: var(--azul);
+}
+
+.inicio-header {
+  text-align: center;
+  background-color: var(--azul);
+  color: var(--blanco);
+  padding: 30px;
+}
+
+.escudo-central {
+  width: 130px;
+}
+
+.titulo-principal {
+  font-size: 2em;
+  margin: 0;
+}
+
+.sigla {
+  font-size: 1.5em;
+  color: var(--dorado);
+}
+
+.introduccion {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 0 20px;
+  text-align: center;
+  font-size: 1.1em;
+}
+
+.secciones {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 40px auto;
+  flex-wrap: wrap;
+}
+
+.boton-seccion {
+  background-color: var(--dorado);
+  color: var(--azul);
+  padding: 15px 25px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1.1em;
+  transition: all 0.3s ease;
+}
+
+.boton-seccion:hover {
+  background-color: var(--azul);
+  color: var(--blanco);
+}
+
+footer {
+  background-color: var(--azul);
+  color: var(--blanco);
+  text-align: center;
+  padding: 20px;
+}
+
+/* NUEVO FONDO CON ESCUDO PARA ADMISION Y VESTIBULAR */
+body.fondo-con-logo {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("../img/logo2.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+body.fondo-con-logo header {
+  background-color: transparent;
+  color: white;
+}
+
+body.fondo-con-logo a {
+  color: #ffd700;
+}
+
+body.fondo-con-logo a:hover {
+  text-decoration: underline;
+}
+
+main.documentos li {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
